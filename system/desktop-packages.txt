@@ -1,0 +1,12 @@
+task-kde-desktop
+sddm-theme-debian-breeze
+desktop-base
+plymouth
+kde-config-gtk-style
+fonts-noto-core
+fonts-noto-color-emoji
+firefox-esr
+kitty
+fastfetch
+zsh
+bash-completion

@@ -1,0 +1,17 @@
+[Desktops]
+Id_1=f3f1fb93-83d9-437a-bf2b-9bf75e3f6936
+Number=1
+Rows=1
+
+[Plugins]
+blurEnabled=true
+translucencyEnabled=true
+
+[Tiling]
+padding=4
+
+[Tiling][7da7e3f6-f146-5aab-bf11-5f3cea7cbbd3]
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
+
+[Xwayland]
+Scale=1

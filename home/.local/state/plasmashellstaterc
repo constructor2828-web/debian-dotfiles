@@ -1,0 +1,8 @@
+[General]
+SystemInstallDate=2026-11-15
+
+[KickerRunnerManager]
+LaunchCounts=1 exec:///usr/bin/partitionmanager,1 exec:///usr/bin/kitty,1 exec:///usr/bin/konsole,1 exec:///usr/bin/systemsettings,1 exec:///usr/bin/kate -b
+
+[KickerRunnerManager][History]
+eb46de3f-7224-4f4a-bd21-408080605fe0=disk ma,kate,syste,ki,kons,konqu,konso
